@@ -1,0 +1,61 @@
+@import '../css/base.css';
+@import '../css/components.css';
+@import '../css/hero-gsap.css';
+
+.landing-hero {
+    padding: 3rem 0 4rem;
+    background:
+        radial-gradient(circle at 15% 8%, rgba(14, 165, 233, 0.13), transparent 24%),
+        linear-gradient(180deg, #f8fbff 0%, #ffffff 38%, #f6f9fc 100%);
+}
+
+.landing-hero-grid {
+    display: grid;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+@media (min-width: 1024px) {
+    .landing-hero-grid { grid-template-columns: 1.05fr 0.95fr; gap: 4rem; }
+}
+
+.landing-hero-copy h1 {
+    margin: 1.25rem 0 0;
+    max-width: 13ch;
+    font-size: clamp(2rem, 4vw, 3.4rem);
+    font-weight: 900;
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+}
+
+.landing-hero-copy .lede {
+    margin-top: 1.1rem;
+    max-width: 38rem;
+    color: var(--cc-ink-soft);
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+
+.landing-hero-copy .cta-row { margin-top: 1.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.hero-panel {
+    border: 1px solid rgba(15, 105, 240, 0.14);
+    border-radius: 1.5rem;
+    overflow: hidden;
+    box-shadow: 0 30px 80px -48px rgba(15, 105, 240, 0.34);
+}
+
+.hero-panel .hero-gsap { min-height: 520px; border-radius: 0; }
+
+.disclaimer {
+    margin-top: 1rem;
+    padding: 0.85rem 1rem;
+    border-radius: 1rem;
+    background: rgba(255,255,255,0.8);
+    border: 1px solid var(--cc-border);
+    font-size: 0.82rem;
+    color: var(--cc-muted);
+}
+
+.pill-list { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1rem; }
+.pill { border-radius: 999px; background: #fff; border: 1px solid var(--cc-border); padding: 0.35rem 0.75rem; font-size: 0.82rem; font-weight: 600; color: var(--cc-ink-soft); }
